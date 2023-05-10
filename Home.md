@@ -14,17 +14,9 @@ The links below provide access to the OceanBase developer documents.
 * [OceanBase 中文开发者进阶教程](https://github.com/oceanbase/kernel-advanced/tree/V1.0.0/zh-CN)
 
 # Developer Guideline
-The **OceanBase Developer Guideline** tells developers how to compile, setup, debug and test OceanBase Database.
+The links below provide access to the OceanBase developer guideline.
 
-Here is the contents:
-
-* [How to compile?](https://github.com/oceanbase/oceanbase/wiki/Compile)
-* [How to setup IDE?](https://github.com/oceanbase/oceanbase/wiki/Set_IDE)
-* [How to deploy?](https://github.com/oceanbase/oceanbase/wiki/Deploy)
-* [How to deploy with docker?](https://github.com/oceanbase/oceanbase/wiki/Deploy_with_Docker)
-* [How to debug?](https://github.com/oceanbase/oceanbase/wiki/Debug)
-* [How to run tests?](https://github.com/oceanbase/oceanbase/wiki/Test)
-* [How to contribute?](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase)
+* [OceanBase Developer Guideline](https://github.com/a1iive/oceanbase/wiki/Developer-Guideline)
 
 # Contributing
 If you have a bug or an idea, read the [contribution guidelines](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase) before opening an issue.  
