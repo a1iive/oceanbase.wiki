@@ -11,3 +11,4 @@ Here is the OceanBase Developer Guideline, which tells developers how to compile
 * [How to deploy with docker?](https://github.com/oceanbase/oceanbase/wiki/Deploy_with_Docker)
 * [How to debug?](https://github.com/oceanbase/oceanbase/wiki/Debug)
 * [How to run tests?](https://github.com/oceanbase/oceanbase/wiki/Test)
+* [How to contribute?](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase)
