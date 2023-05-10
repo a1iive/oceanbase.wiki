@@ -1,5 +1,6 @@
 '''Contents'''
 * [[Home | OceanBase Wiki]]
+* [[Contribution Guideline | Contribution Guideline]]
 * [[Developer Guideline | Developer Guideline]]
 * [[Code of Conduct | Code of Conduct]]
 
