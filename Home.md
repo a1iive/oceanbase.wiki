@@ -1,27 +1,22 @@
 # Welcome to OceanBase Database
 OceanBase Database is a distributed relational database. It is developed entirely by Ant Group. OceanBase Database is built on a common server cluster. Based on the [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf) protocol and its distributed structure, OceanBase Database provides high availability and linear scalability. OceanBase Database is not dependent on specific hardware architectures.
 
-# User Documentation
-The links below provide access to the OceanBase user documents.
-
-* [OceanBase Documentation](https://en.oceanbase.com/docs/community-observer-en-10000000000829647)
-* [OceanBase 中文入门教程](https://github.com/oceanbase/tutorials-doc/tree/V1.0.0/zh-CN)
-
-# Developer Documentation
-The links below provide access to the OceanBase developer documents.
-
-* [OceanBase 中文开发者入门教程](https://github.com/oceanbase/kernel-quickstart/tree/V1.0.0/zh-CN)
-* [OceanBase 中文开发者进阶教程](https://github.com/oceanbase/kernel-advanced/tree/V1.0.0/zh-CN)
-
 # Developer Guideline
 The links below provide access to the OceanBase developer guideline.
 
 * [OceanBase Developer Guideline](https://github.com/a1iive/oceanbase/wiki/Developer-Guideline)
 
-# Contributing
-If you have a bug or an idea, read the [contribution guideline](https://github.com/oceanbase/oceanbase/wiki/Contribute-to-OceanBase) before opening an issue.
+# Developer Documentation
+The links below provide access to the OceanBase developer documents.
 
-If you are willing to tackle some open issues, try on some [good first issues](https://github.com/oceanbase/oceanbase/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22).
+* [OceanBase Developer Get-Start Tutorial (Chinese)](https://github.com/oceanbase/kernel-quickstart/tree/V1.0.0/zh-CN)
+* [OceanBase Developer Advanced Tutorial (Chinese)](https://github.com/oceanbase/kernel-advanced/tree/V1.0.0/zh-CN)
+
+# User Documentation
+The links below provide access to the OceanBase user documents.
+
+* [OceanBase Documentation](https://en.oceanbase.com/docs/community-observer-en-10000000000829647)
+* [OceanBase Documentation (Chinese)](https://github.com/oceanbase/tutorials-doc/tree/V1.0.0/zh-CN)
 
 # Community
 Join the OceanBase community via:
